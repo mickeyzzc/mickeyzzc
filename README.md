@@ -1,6 +1,6 @@
 # Hi there, I'm MickeyZZC 👋
 
-**运维开发工程师 | Ops/DevOps Engineer** — China · [Blog](https://blog.mickeyzzc.tech/) · [Mi&amp;Bee Studio](https://www.mickeyzzc.tech)
+**运维开发工程师 | Ops/DevOps Engineer** — China · [Blog](https://blog.mickeyzzc.top/) · [Mi&amp;Bee Studio](https://www.mickeyzzc.top)
 
 ---
 
@@ -11,7 +11,7 @@
 - 🛠 **技术栈**：Golang / Rust / Python / Shell / Lua / C；ESP32、STM32 等嵌入式开发
 - 📊 **监控平台**：基于 Prometheus / Thanos / VictoriaMetrics 搭建过支持日千亿指标量的跨地域混合云监控平台，持有 4 项专利
 - 🌱 **开源贡献**：[Thanos](https://github.com/thanos-io/thanos/pull/6267)、[kube-state-metrics](https://github.com/kubernetes/kube-state-metrics/pull/2217)；曾用 Rust 为 [DeepFlow](https://github.com/deepflowys/deepflow) 实现 MongoDB 协议解码，并受邀做现场分享
-- 📝 **更多介绍**：见[关于我](https://blog.mickeyzzc.tech/about.html)
+- 📝 **更多介绍**：见[关于我](https://blog.mickeyzzc.top/about.html)
 
 ### 代表项目
 
@@ -39,7 +39,7 @@ An Ops/DevOps engineer who grew from operations into development (known online i
 - 🛠 **Tech stack**: Golang / Rust / Python / Shell / Lua / C; embedded dev on ESP32, STM32, etc.
 - 📊 **Monitoring**: Built a cross-region hybrid-cloud monitoring platform handling billions of metrics per day with Prometheus / Thanos / VictoriaMetrics; holder of 4 patents
 - 🌱 **Open source**: Contributor to [Thanos](https://github.com/thanos-io/thanos/pull/6267) and [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics/pull/2217); implemented MongoDB protocol decoding in Rust for [DeepFlow](https://github.com/deepflowys/deepflow)'s agent and gave an invited talk about it
-- 📝 **More**: see [About me](https://blog.mickeyzzc.tech/about.html)
+- 📝 **More**: see [About me](https://blog.mickeyzzc.top/about.html)
 
 ### Featured projects
 
